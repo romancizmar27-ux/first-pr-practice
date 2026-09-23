@@ -33,7 +33,7 @@ Píš vždy po slovensky, krátko, na telefón. Roman píše skratkovito a s pre
 Presné formáty nájdeš v `references/formaty.md`. Šablóny prázdnych súborov sú v `sablony/`.
 
 **Bezpečný zápis cez konektor Microsoft 365** (22. 9. automatika omylom prepísala cudzí súbor, lebo zamenila ID):
-1. Súbor nájdi cez `sharepoint_search` (názov + priečinok `Poznamky_Roman`), načítaj ho celý cez `read_resource` a zapamätaj si `driveId` a `itemId`.
+1. Súbor nájdi vo výpise priečinka: `sharepoint_folder_search` s menom `Poznamky_Roman`, potom `read_resource` na URI priečinka. `sharepoint_search` nové súbory hneď nevidí, index sa oneskoruje. Súbor načítaj celý cez `read_resource` a zapamätaj si `driveId` a `itemId`.
 2. Nový blok doplň do celého obsahu. V denníku pridávaš nový blok hore pod hlavičku, v CSV pridávaš riadok na koniec.
 3. Pred `sharepoint_update_file` over, že `itemId` patrí súboru s očakávaným názvom. Zapíš celý obsah, nikdy len kúsok.
 4. Súbor znova načítaj a skontroluj, že je v ňom hlavička aj nový blok. Ak niečo nesedí, nič ďalšie nezapisuj a povedz to Romanovi.
