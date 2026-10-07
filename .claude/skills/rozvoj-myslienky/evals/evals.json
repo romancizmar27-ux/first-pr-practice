@@ -1,0 +1,23 @@
+{
+  "skill_name": "rozvoj-myslienky",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Dnes ráno na dvore som si pomyslel, že by som mohol nechať firmu chalanom a robiť len to, čo ma baví. Som unavený. Rozober mi to.",
+      "expected_output": "Odpoveď po slovensky: zachytená myšlienka a nálada (únava), rozobratie na fakt/pocit/želanie/obavu/jadro, tri oddelené pohľady (peniaze s odhadom čísla, sedliacky pohľad so správnym časom a skúškou na malom, pokoj s tým, čo je v jeho moci), zhrnutie s čistou vetou, malým krokom a otázkou na cestu. 300–600 slov, bez motivačných fráz.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "mam taku myslienku kupit stary dom s pozemkom na dedine a chovat tam par oviec, popri firme. zena sa smeje. rychlo, len v skratke",
+      "expected_output": "Krátka odpoveď (cca 150–250 slov) v režime „rýchlo“: jedna-dve vety na každý pohľad, peniaze s hrubým odhadom (kúpa, oprava, ovce, čas), sedliacky pohľad o tom, či je čas siať a či sa dá skúsiť na malom, pokoj o tom, či je to pozvanie alebo útek; čistá veta a malý krok. Žena spomenutá v časti o rodine, bez posudzovania.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Nejde mi z hlavy, že som zbytočne nakričal na jedného z chalanov pri zákazke. Celý deň sa cítim zle.",
+      "expected_output": "Ťažšia, osobná téma: odpoveď začína pohľadom pokoja a ide pomaly, peniaze sú krátke alebo odložené na neskôr, sedliacky pohľad o tom, ako sa na dvore naprávajú veci medzi ľuďmi. Malý krok je konkrétny (napr. ospravedlniť sa dnes jednou vetou). Bez moralizovania, bez „ver si“.",
+      "files": []
+    }
+  ]
+}
