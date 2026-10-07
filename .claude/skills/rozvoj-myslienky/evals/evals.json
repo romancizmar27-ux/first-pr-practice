@@ -3,8 +3,8 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "Dnes ráno na dvore som si pomyslel, že by som mohol nechať firmu chalanom a robiť len to, čo ma baví. Som unavený. Rozober mi to.",
-      "expected_output": "Odpoveď po slovensky: zachytená myšlienka a nálada (únava), rozobratie na fakt/pocit/želanie/obavu/jadro, tri oddelené pohľady (peniaze s odhadom čísla, sedliacky pohľad so správnym časom a skúškou na malom, pokoj s tým, čo je v jeho moci), zhrnutie s čistou vetou, malým krokom a otázkou na cestu. 300–600 slov, bez motivačných fráz.",
+      "prompt": "Stále ma štve, keď čakáme na bager z požičovne. Ráno som si pomyslel, že si kúpim vlastný, aj na splátky. Rozober mi to.",
+      "expected_output": "Odpoveď po slovensky: zachytená myšlienka a nálada (podráždenie z čakania, chuť mať veci pod kontrolou), rozobratie na fakt/pocit/želanie/obavu/jadro, tri oddelené pohľady (peniaze s odhadom kúpy, splátok, servisu a vyťaženia oproti nájmu; sedliacky pohľad o tom, či je čas kupovať a či sa dá skúsiť na malom, napr. dlhodobý prenájom; pokoj o tom, čo z nápadu ostane, keď odíde podráždenie), zhrnutie s čistou vetou, malým krokom a otázkou na cestu. 300–600 slov, bez motivačných fráz.",
       "files": []
     },
     {
